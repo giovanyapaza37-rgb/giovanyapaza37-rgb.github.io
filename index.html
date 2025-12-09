@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kadhos Camp 2026 - Sin Límites</title>
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Nunito:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para íconos (opcional pero útil) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Nuestro CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ========== HEADER / NAVBAR ========== -->
+    <header class="header">
+        <div class="container header-container">
+            <!-- Logo -->
+            <div class="logo">
+                <img src="assets/images/logo.png" alt="Logo Kadhos Camp 2026" id="logo-img">
+                <span class="logo-text">Kadosh Camp 2026</span>
+            </div>
+
+            <!-- Menú de navegación -->
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#equipos">Equipos</a></li>
+                    <li><a href="#actividades">Actividades</a></li>
+                    <li><a href="#ubicacion">Ubicación</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <!-- Botón de inscripción (WhatsApp) -->
+            <a href="https://wa.me/59177995148?text=¡Hola!%20Quiero%20inscribirme%20en%20Kadhos%20Camp%202026" 
+               class="btn btn-inscribir" 
+               target="_blank">
+                <i class="fab fa-whatsapp"></i> ¡Inscríbete!
+            </a>
+
+            <!-- Menú hamburguesa para móvil -->
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="inicio">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Kadosh Camp 2026 <span class="highlight">Sin Límites</span></h1>
+                <p class="hero-subtitle">Una aventura diseñada para crecer, superar límites y vivir cuatro días inolvidables.</p>
+                <div class="hero-dates">
+                    <p><i class="fas fa-calendar-alt"></i> 7 al 10 de Enero 2026</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Campamento El Bosque Verde</p>
+                </div>
+                <div class="hero-buttons">
+                    <a href="https://wa.me/59177995148?text=¡Hola!%20Quiero%20inscribirme%20en%20Kadhos%20Camp%202026" 
+                       class="btn btn-hero" 
+                       target="_blank">
+                        <i class="fab fa-whatsapp"></i> INSCRÍBETE AHORA
+                    </a>
+                    <a href="#sobre" class="btn btn-secondary">Conoce más</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Imagen ilustrativa del campamento -->
+                <img src="assets/images/poster.png" alt="Ilustración campamento juvenil">
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SOBRE EL CAMPAMENTO ========== -->
+    <section class="section sobre" id="sobre">
+        <div class="container">
+            <h2 class="section-title">¿De qué trata el campamento?</h2>
+            <p class="section-subtitle">Un espacio creado para desconectarte del ruido, conectar con amigos y vivir experiencias únicas.</p>
+            
+            <div class="sobre-cards">
+                <!-- Tarjeta 1 -->
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-campground"></i>
+                    </div>
+                    <h3>Vida en campamento</h3>
+                    <p>Vive la experiencia de dormir en carpas, compartir con amigos y disfrutar de la naturaleza.</p>
+                </div>
+                
+                <!-- Tarjeta 2 -->
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>Fogatas y dinámicas</h3>
+                    <p>Noches llenas de fogatas, juegos, canto y momentos espirituales inolvidables.</p>
+                </div>
+                
+                <!-- Tarjeta 3 -->
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Trabajo en equipo</h3>
+                    <p>Fortalece tu carácter, liderazgo y amistades a través de desafíos grupales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FECHAS Y DURACIÓN ========== -->
+    <section class="section fechas">
+        <div class="container">
+            <h2 class="section-title">Fechas y Duración</h2>
+            <div class="fechas-content">
+                <div class="fecha-card">
+                    <i class="fas fa-calendar-check"></i>
+                    <h3>7 al 10 de Enero 2026</h3>
+                    <p>4 días / 3 noches</p>
+                </div>
+                <div class="fecha-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Horarios</h3>
+                    <p>Inicio: 9:00 AM<br>Retorno: 5:00 PM</p>
+                </div>
+                <div class="fecha-card">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <h3>Ubicación</h3>
+                    <p>Campamento "Luz de Vida"</p>
+                    <p>tranca Oruro - Cochabamba</p>
+                </div>
+            </div>
+            <div class="fechas-cta">
+                <a href="https://wa.me/59177995148?text=¡Hola!%20Tengo%20dudas%20sobre%20las%20fechas%20del%20campamento" 
+                   class="btn btn-fechas" 
+                   target="_blank">
+                    <i class="fab fa-whatsapp"></i> ¿Tienes preguntas sobre fechas?
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== EQUIPOS ========== -->
+    <section class="section equipos" id="equipos">
+        <div class="container">
+            <h2 class="section-title">Nuestros Equipos</h2>
+            <p class="section-subtitle">Forma parte de un equipo, compite y gana amistades para toda la vida.</p>
+            
+            <div class="equipos-grid">
+                <!-- Equipo Águilas -->
+                <div class="equipo-card equipo-aguilas">
+                    <div class="equipo-icon">
+                        <i class="fa-solid fa-feather-pointed"></i>
+                    </div>
+                    <h3>Águilas</h3>
+                    <p>Volamos alto, vista aguda y espíritu libre.</p>
+                </div>
+                
+                <!-- Equipo Osos -->
+                <div class="equipo-card equipo-panteras">
+                    <div class="equipo-icon">
+                        <i class="fas fa-paw"></i>
+                    </div>
+                    <h3>Osos</h3>
+                    <p>Fuerza, resistencia y corazón protector.</p>
+                </div>
+                
+                <!-- Equipo Leones -->
+                <div class="equipo-card equipo-leones">
+                    <div class="equipo-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3>Leones</h3>
+                    <p>Coraje, realeza y trabajo en manada.</p>
+                </div>
+                
+                <!-- Equipo Lobos -->
+                <div class="equipo-card equipo-osos">
+                    <div class="equipo-icon">
+                        <i class="fa-solid fa-cat"></i>
+                    </div>
+                    <h3>Lobos</h3>
+                    <p>Agilidad, misterio y precisión nocturna.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ACTIVIDADES ========== -->
+    <section class="section actividades" id="actividades">
+        <div class="container">
+            <h2 class="section-title">Actividades</h2>
+            <p class="section-subtitle">Diversión, aventura y crecimiento en cada actividad.</p>
+            
+            <div class="actividades-grid">
+                <!-- Actividad 1 -->
+                <div class="actividad-card">
+                    <img src="assets/images/predica.png" alt="Senderismo">
+                    <h3>Predicas</h3>
+                    <p>Escucha palabra que anima y edifica tu vida</p>
+                </div>
+                
+                <!-- Actividad 2 -->
+                <div class="actividad-card">
+                    <img src="assets/images/fogata.jpg" alt="Fogata">
+                    <h3>Fogata nocturna</h3>
+                    <p>Historias, canciones y momentos alrededor del fuego.</p>
+                </div>
+                
+                <!-- Actividad 3 -->
+                <div class="actividad-card">
+                    <img src="assets/images/juegos.jpg" alt="Juegos">
+                    <h3>Juegos competitivos</h3>
+                    <p>Desafíos por equipos llenos de adrenalina y risas.</p>
+                </div>
+                
+                <!-- Actividad 4 -->
+                <div class="actividad-card">
+                    <img src="assets/images/talentos.jpg" alt="Canoa">
+                    <h3>Noche de Talentos</h3>
+                    <p>Explora tus talentos y exponlos.</p>
+                </div>
+                
+                <!-- Actividad 5 -->
+                <div class="actividad-card">
+                    <img src="assets/images/talleres.jpg" alt="Taller">
+                    <h3>Talleres y charlas</h3>
+                    <p>Aprende, comparte y crece espiritualmente.</p>
+                </div>
+                
+                <!-- Actividad 6 -->
+                <div class="actividad-card">
+                    <img src="assets/images/alabanza.jpg" alt="Música">
+                    <h3>Música y alabanzas</h3>
+                    <p>Celebra con cantos y dinámicas grupales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROMO DICIEMBRE ========== -->
+    <section class="section promo">
+        <div class="container">
+            <div class="promo-content">
+                <h2 class="promo-title">Promoción Especial Diciembre</h2>
+                <p class="promo-subtitle">Inscríbete antes del 31 de diciembre y obtén un <strong>20% de descuento</strong>.</p>
+                
+                <div class="precios">
+                    <div class="precio-antiguo">
+                        <span>Precio normal: Bs. 120</span>
+                    </div>
+                    <div class="precio-nuevo">
+                        <span>Precio con descuento: <strong>Bs. 100</strong></span>
+                    </div>
+                </div>
+                
+                <div class="incluye">
+                    <h4>El precio incluye:</h4>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Alimentación completa</li>
+                        <li><i class="fas fa-check"></i> Alojamiento en carpas</li>
+                        <li><i class="fas fa-check"></i> Transporte ida y vuelta</li>
+                        <li><i class="fas fa-check"></i> Materiales de actividades</li>
+                    </ul>
+                </div>
+                
+                <a href="https://wa.me/59177995148?text=¡Hola!%20Quiero%20aprovechar%20la%20promoción%20de%20diciembre%20para%20Kadhos%20Camp%202026" 
+                   class="btn btn-promo" 
+                   target="_blank">
+                    <i class="fab fa-whatsapp"></i> APROVECHAR PROMO
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== UBICACIÓN ========== -->
+    <section class="section ubicacion" id="ubicacion">
+        <div class="container">
+            <h2 class="section-title">Ubicación</h2>
+            <p class="section-subtitle">Campamento "El Bosque Verde" - Un lugar seguro y preparado para la aventura.</p>
+            
+            <div class="ubicacion-content">
+                <div class="mapa">
+                    <!-- Aquí irá el mapa de Google Maps -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d121449.80474934226!2d-67.17813660458681!3d-17.964476432868064!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x93e2b9de35ca75a5%3A0xca39efcdcefd5ab0!2sCentro%20De%20Retiro%20Luz%20De%20Vida!5e0!3m2!1ses-419!2sbo!4v1765234556706!5m2!1ses-419!2sbo" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="ubicacion-info">
+                    <h3><i class="fas fa-map-marker-alt"></i> Dirección</h3>
+                    <p>Carretera Oruro - Cochabamba Centro de Retiro Luz de Vida, Oruro - Bolivia.</p>
+                    
+                    <h3><i class="fas fa-car"></i> Cómo llegar</h3>
+                    <p>Transporte incluido desde punto de encuentro central. También puedes llegar en vehículo particular.</p>
+                    
+                    <a href="https://maps.app.goo.gl/sJTjcMMuxfxk99Ls8" 
+                       class="btn btn-mapa" 
+                       target="_blank">
+                        <i class="fas fa-directions"></i> Cómo llegar con Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PREGUNTAS FRECUENTES ========== -->
+    <section class="section faq">
+        <div class="container">
+            <h2 class="section-title">Preguntas Frecuentes</h2>
+            
+            <div class="faq-list">
+                <!-- Pregunta 1 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Qué debo llevar al campamento?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ropa cómoda, saco de dormir, ropa abrigada para la noche, artículos de higiene personal y lo más importante tu biblia y mucho ánimo.</p>
+                    </div>
+                </div>
+                
+                <!-- Pregunta 2 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Puedo elegir mi equipo?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sí, puedes indicar tu preferencia al inscribirte. Haremos lo posible por asignarte al equipo que elijas, sujeto a disponibilidad.</p>
+                    </div>
+                </div>
+                
+                <!-- Pregunta 3 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Cuál es la edad mínima para participar?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>El campamento está diseñado para jóvenes de 13 a 25 años. Para edades menores, consultar directamente.</p>
+                    </div>
+                </div>
+                
+                <!-- Pregunta 4 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Qué pasa si llueve durante el campamento?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Contamos con áreas cubiertas y actividades alternativas. El campamento se realiza llueva o truene (con seguridad primero).</p>
+                    </div>
+                </div>
+                
+                <!-- Pregunta 5 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Cómo realizo el pago?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Aceptamos transferencias bancarias, depósitos y pagos en efectivo. Al contactarte por WhatsApp te daremos los detalles.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACTO ========== -->
+    <section class="section contacto" id="contacto">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <p class="section-subtitle">¿Tienes dudas? Escríbenos y te asesoramos de inmediato.</p>
+            
+            <div class="contacto-content">
+                <div class="contacto-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>WhatsApp</h3>
+                    <p>Respuesta inmediata</p>
+                    <a href="https://wa.me/59177995148?text=¡Hola!%20Tengo%20una%20consulta%20sobre%20Kadhos%20Camp%202026" 
+                       class="btn btn-contacto" 
+                       target="_blank">
+                        Escribir ahora
+                    </a>
+                </div>
+                
+                <div class="contacto-item">
+                    <i class="fas fa-phone"></i>
+                    <h3>Teléfono</h3>
+                    <p>Lunes a Viernes 9:00 - 18:00</p>
+                    <a href="tel:+59177995148" class="btn btn-contacto">
+                        Llamar ahora
+                    </a>
+                </div>
+                
+                <div class="contacto-item">
+                    <i class="fab fa-facebook"></i>
+                    <h3>Facebook</h3>
+                    <p>Síguenos para ver fotos y videos</p>
+                    <a href="https://www.facebook.com/CampRompiendoCadenas?rdid=4MO820FXnYEIXwh6&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1AQcLfkuP3%2F#" 
+                       class="btn btn-contacto" 
+                       target="_blank">
+                        @kadoshcamp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="assets/images/logo.png" alt="Logo Kadhos Camp">
+                    <h3>Kadhos Camp 2026</h3>
+                    <p>Sin Límites</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Enlaces rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#sobre">Sobre el campamento</a></li>
+                        <li><a href="#equipos">Equipos</a></li>
+                        <li><a href="#actividades">Actividades</a></li>
+                        <li><a href="#ubicacion">Ubicación</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Síguenos</h4>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/CampRompiendoCadenas?rdid=4MO820FXnYEIXwh6&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1AQcLfkuP3%2F#" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.tiktok.com/@kadoshcamp5" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Kadhos Camp 2026 - Sin Límites. Todos los derechos reservados.</p>
+                <p>Desarrollado por Giovany Enrique Apaza Apaza #72342093</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== SCRIPTS ========== -->
+    <!-- Nuestro JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
